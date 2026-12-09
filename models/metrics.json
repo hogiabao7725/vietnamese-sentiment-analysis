@@ -1,0 +1,87 @@
+{
+  "selected_model": "LinearSVC",
+  "label_map": {
+    "0": "Negative",
+    "1": "Neutral",
+    "2": "Positive"
+  },
+  "comparison": [
+    {
+      "Model": "Naive Bayes",
+      "Accuracy": 0.8648,
+      "Precision (Macro)": 0.9101,
+      "Recall (Macro)": 0.6114,
+      "F1-Score (Macro)": 0.5959,
+      "Train Time (s)": 0.003
+    },
+    {
+      "Model": "LogisticRegression",
+      "Accuracy": 0.8481,
+      "Precision (Macro)": 0.687,
+      "Recall (Macro)": 0.7195,
+      "F1-Score (Macro)": 0.6964,
+      "Train Time (s)": 5.2519
+    },
+    {
+      "Model": "LinearSVC",
+      "Accuracy": 0.8762,
+      "Precision (Macro)": 0.7158,
+      "Recall (Macro)": 0.7023,
+      "F1-Score (Macro)": 0.7078,
+      "Train Time (s)": 0.6754
+    }
+  ],
+  "confusion_matrices": {
+    "Naive Bayes": [
+      [
+        1322,
+        0,
+        87
+      ],
+      [
+        99,
+        1,
+        67
+      ],
+      [
+        175,
+        0,
+        1415
+      ]
+    ],
+    "LogisticRegression": [
+      [
+        1238,
+        121,
+        50
+      ],
+      [
+        64,
+        69,
+        34
+      ],
+      [
+        131,
+        81,
+        1378
+      ]
+    ],
+    "LinearSVC": [
+      [
+        1298,
+        49,
+        62
+      ],
+      [
+        70,
+        48,
+        49
+      ],
+      [
+        121,
+        41,
+        1428
+      ]
+    ]
+  }
+}
