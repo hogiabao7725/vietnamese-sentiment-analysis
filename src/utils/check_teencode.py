@@ -52,7 +52,7 @@ def get_unique_words(csv_path: Path) -> set[str]:
 
 def main() -> None:
     """Find and print unique suspected teencode words in train.csv and test.csv."""
-    project_root = Path(__file__).resolve().parent.parent
+    project_root = Path(__file__).resolve().parent.parent.parent
     raw_dir = project_root / "data" / "raw"
 
     unique_words: set[str] = set()

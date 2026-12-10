@@ -26,7 +26,7 @@ def merge_split(split_dir: Path, output_csv: Path) -> pd.DataFrame:
 
 def main() -> None:
     """Merge raw UIT-VSFC train and test text files into CSV files under data/raw/."""
-    base_dir = Path(__file__).resolve().parent.parent
+    base_dir = Path(__file__).resolve().parent.parent.parent
     raw_dir = base_dir / "data" / "raw"
 
     for split in ("train", "test"):
