@@ -12,7 +12,7 @@
       "Precision (Macro)": 0.9101,
       "Recall (Macro)": 0.6114,
       "F1-Score (Macro)": 0.5959,
-      "Train Time (s)": 0.003
+      "Train Time (s)": 0.0062
     },
     {
       "Model": "LogisticRegression",
@@ -20,7 +20,7 @@
       "Precision (Macro)": 0.687,
       "Recall (Macro)": 0.7195,
       "F1-Score (Macro)": 0.6964,
-      "Train Time (s)": 5.2519
+      "Train Time (s)": 6.0058
     },
     {
       "Model": "LinearSVC",
@@ -28,7 +28,7 @@
       "Precision (Macro)": 0.7158,
       "Recall (Macro)": 0.7023,
       "F1-Score (Macro)": 0.7078,
-      "Train Time (s)": 0.6754
+      "Train Time (s)": 0.9495
     }
   ],
   "confusion_matrices": {
