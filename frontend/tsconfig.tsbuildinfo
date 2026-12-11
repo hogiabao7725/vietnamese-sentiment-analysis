@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/sentiment.ts","./src/components/BatchAnalyzer.tsx","./src/components/Header.tsx","./src/components/SingleAnalyzer.tsx","./src/constants/sentiment.ts","./src/types/sentiment.ts"],"version":"5.9.3"}
